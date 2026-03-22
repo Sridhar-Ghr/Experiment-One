@@ -1,0 +1,30 @@
+<div>
+  <h2>Movie Ticket Booking</h2>
+
+  <!-- Movie Selection -->
+  <label>Movie:</label>
+  <select [(ngModel)]="movie" (change)="calculatePrice()">
+    <option value="">Select Movie</option>
+    <option value="100">Movie One - ₹100</option>
+    <option value="150">Movie Two - ₹150</option>
+    <option value="120">Movie Three - ₹120</option>
+  </select>
+
+  <br><br>
+
+  <!-- Number of Tickets -->
+  <label>Tickets:</label>
+  <input type="number"
+         [(ngModel)]="tickets"
+         (input)="calculatePrice()"
+         [ngClass]="{'error': submitted && tickets <= 0}">
+
+  <br><br>
+
+  <!-- Button -->
+  <button (click)="bookTicket()">Book</button>
+
+  <!-- Output -->
+  <p>{{message}}</p>
+  <p *ngIf="total > 0">Total Price: ₹{{total}}</p>
+</div>

@@ -1,0 +1,70 @@
+/* Container styling */
+div {
+  width: 300px;
+  margin: 40px auto;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-family: Arial, sans-serif;
+  background-color: #fafafa;
+}
+
+/* Heading */
+h2 {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+/* Labels */
+label {
+  font-weight: bold;
+}
+
+/* Inputs and select */
+input, select {
+  width: 100%;
+  padding: 6px;
+  margin-top: 5px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+/* Focus effect */
+input:focus, select:focus {
+  border-color: #007bff;
+  outline: none;
+}
+
+/* Error styling */
+.error {
+  border: 1px solid red;
+}
+
+/* Button */
+button {
+  width: 100%;
+  padding: 8px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* Button hover */
+button:hover {
+  background-color: #0056b3;
+}
+
+/* Message text */
+p {
+  margin-top: 10px;
+  text-align: center;
+}
+
+/* Total price highlight */
+p:last-child {
+  font-weight: bold;
+  color: green;
+}
